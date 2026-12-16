@@ -32,8 +32,8 @@ import Result from './components/Result.astro';
   caption="Calibration movements, bone length and joint angle errors, and pressure residuals"
   captionZh="标定动作序列、骨长和关节角估计误差及压力残差"
   video="calibration" label="Glove calibration sequence" labelZh="手套标定动作演示">
-  <span lang="en">In a single sequence of hand movements, EgoLoong corrects sensor alignment, estimates the wearer’s finger bone lengths and measures how glove deformation affects pressure readings. After compensation, residual pressure across six hand regions ranged from <strong>0.0010 to 0.1131 kPa</strong> during movement without external contact.</span>
-  <span lang="zh-CN">佩戴者只需完成一组手部动作，系统就能校正传感器朝向、估计个人指骨长度，并测量手套形变引起的压力偏移。补偿后，在没有外部接触的连续运动中，手部六个区域的压力残差为 <strong>0.0010–0.1131 kPa</strong>。</span>
+  <span lang="en">After a single calibration sequence, joint angle RMSE across the five digits was <strong>4.55°–5.75°</strong>, mean bone length RMSE was <strong>below 1 mm</strong> for the index finger’s proximal and middle phalanges, and residual pressure without contact was <strong>0.0010–0.1131 kPa</strong>.</span>
+  <span lang="zh-CN">完成一组标定动作后，五指关节角均方根误差（RMSE）为 <strong>4.55°–5.75°</strong>，食指近节和中节指骨的骨长平均 RMSE 均<strong>低于 1 mm</strong>，无接触时的压力残差为 <strong>0.0010–0.1131 kPa</strong>。</span>
 </Result>
 
 <Result n={3} anchor="reconstruction" width={879} height={821}
@@ -54,10 +54,10 @@ import Result from './components/Result.astro';
 </Result>
 
 <Result n={5} anchor="replay" width={866} height={961}
-  title="Bimanual robot replay" zh="双臂机器人动作回放"
+  title="Robot replay" zh="机器人回放"
   caption="Human demonstration, simulation and physical replay with left and right hand trajectories"
   captionZh="真人示范、仿真与真机回放对比及左右手轨迹分析"
   video="replay" label="Six synchronised views of the same task" labelZh="真人、仿真和真机六视角同步回放">
-  <span lang="en">We mapped a human demonstration to the joints and fingers of a dual-arm robot and checked the motion in simulation before physical replay. The robot pulled the box closer, placed <strong>all three workpieces</strong> inside and returned to its starting posture.</span>
-  <span lang="zh-CN">我们将真人示范转换为双臂机器人和灵巧手的关节轨迹，先在仿真中验证，再用真机回放。机器人拉近收纳盒，依次将<strong>三个工件全部放入盒内</strong>，随后回到待机姿态。</span>
+  <span lang="en">The robot pulled the box closer and placed all three workpieces inside, with trajectory errors relative to the human demonstration of <strong>5.07–11.93 mm</strong> for the left hand and <strong>6.87–10.76 mm</strong> for the right.</span>
+  <span lang="zh-CN">机器人复现了拉盒和三次抓放动作，与真人示范相比，左手轨迹误差为 <strong>5.07–11.93 mm</strong>，右手为 <strong>6.87–10.76 mm</strong>。</span>
 </Result>

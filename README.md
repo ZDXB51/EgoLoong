@@ -19,10 +19,10 @@ Furthermore, the data processing platform adopts dependency-aware parallel sched
 | Experiment | Finding |
 | --- | --- |
 | [Wearable capture](docs/media/fig-1.png) | Head-mounted cameras and wrist markers complement 16 inertial sensors and 68 pressure sensing sites on each glove. |
-| [Glove calibration](docs/media/fig-2.png) | A single hand movement sequence calibrates sensor alignment, finger bone lengths and pressure offsets. |
+| [Glove calibration](docs/media/fig-2.png) | After a single calibration sequence, joint angle RMSE across the five digits was 4.55°–5.75°, mean bone length RMSE was below 1 mm for the index finger’s proximal and middle phalanges, and residual pressure without contact was 0.0010–0.1131 kPa. |
 | [Pose reconstruction](docs/media/fig-3.png) | On the evaluated sequence, fingertip position RMSE fell from 47.14 mm with vision and stereo depth to 18.13 mm with full fusion. |
 | [Parallel processing](docs/media/fig-4.png) | Dynamic scheduling reduced completion time by 12.86% to 17.62% across the tested batch sizes. |
-| [Robot replay](docs/media/fig-5.png) | The robot pulled the box closer and moved all three workpieces into it. |
+| [Robot replay](docs/media/fig-5.png) | The robot pulled the box closer and placed all three workpieces inside, with trajectory errors relative to the human demonstration of 5.07–11.93 mm for the left hand and 6.87–10.76 mm for the right. |
 
 ## Project page
 
