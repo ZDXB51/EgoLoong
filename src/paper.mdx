@@ -48,7 +48,8 @@ import Result from './components/Result.astro';
 <Result n={4} anchor="processing" width={874} height={879}
   title="Parallel data processing" zh="多模态数据并行处理"
   caption="EgoLoong Studio, the scheduling algorithm and measured completion times"
-  captionZh="EgoLoong Studio 数据平台、调度算法与实测完成时间">
+  captionZh="EgoLoong Studio 数据平台、调度算法与实测完成时间"
+  video="processing" label="Synchronised playback of video, hand poses and action annotations in EgoLoong Studio" labelZh="EgoLoong Studio 中的视频、手部姿态与动作标注同步回放">
   <span lang="en">EgoLoong Studio schedules processing tasks according to their dependencies, estimated runtimes and available CPU and GPU capacity. Across four tested batch sizes, dynamic scheduling cut total completion time by <strong>12.86% to 17.62%</strong> compared with the two-level parallel scheduler on the same hardware.</span>
   <span lang="zh-CN">EgoLoong Studio 根据任务依赖关系、预计耗时和 CPU、GPU 的可用资源动态安排处理顺序。在四种测试批量下，与相同硬件上的双层并行调度基线相比，动态调度将总完成时间缩短了 <strong>12.86%–17.62%</strong>。</span>
 </Result>

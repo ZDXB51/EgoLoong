@@ -29,7 +29,7 @@ npm run dev
 | 2.1 | 图 1 | — | — |
 | 2.2 | 图 2 | 标定.mp4 | calibration.mp4 |
 | 2.3 | 图 3 | 双手骨架.mp4 | hands.mp4 |
-| 2.4 | 图 4 | — | — |
+| 2.4 | 图 4 | 白色主题回放界面.webm | processing.mp4 |
 | 2.5 | 图 5 | 真机回放_六视角同步.mp4 | replay.mp4 |
 
 ## GitHub Pages 发布
