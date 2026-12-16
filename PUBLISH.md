@@ -6,7 +6,7 @@
 
 ## 论文链接
 
-在 `src/paper.mdx` 顶部的 `paperUrl: ""` 中填入完整的 arXiv 论文地址，再运行 `npm run build`。地址留空时，Paper 仅占位。填写后，点击按钮会在新标签页打开论文。
+在 `src/paper.mdx` 顶部的 `paperUrl: ""` 中填入完整的 arXiv 论文地址，再运行 `npm run build`。地址留空时，Paper 仅占位，Citation 中的链接与论文编号也留空。填写后，Paper 和 Citation 会使用同一地址，引用中的论文编号将从地址提取。机构作者、年份和学科分类分别由 `citationAuthor`、`citationYear` 和 `primaryClass` 指定。
 
 ## 更新页面
 
@@ -29,7 +29,7 @@ npm run dev
 | 2.1 | 图 1 | — | — |
 | 2.2 | 图 2 | 标定.mp4 | calibration.mp4 |
 | 2.3 | 图 3 | 双手骨架.mp4 | hands.mp4 |
-| 2.4 | 图 4 | 白色主题回放界面.webm | processing.mp4 |
+| 2.4 | 图 4 | 数据平台_黑.mp4 | processing.mp4 |
 | 2.5 | 图 5 | 真机回放_六视角同步.mp4 | replay.mp4 |
 
 ## GitHub Pages 发布

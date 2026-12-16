@@ -41,6 +41,7 @@
   function activeSection(){
     let n=0;
     sections.forEach((section,i)=>{ if(section.getBoundingClientRect().top<window.innerHeight*.31)n=i; });
+    if (window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-2) n=sections.length-1;
     links.forEach((a,i)=>i===n?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
   }
   window.addEventListener('scroll',activeSection,{passive:true});

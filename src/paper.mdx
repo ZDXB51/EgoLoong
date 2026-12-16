@@ -1,6 +1,9 @@
 ---
 title: "EgoLoong: An integrated wearable system enables high-precision multimodal capture of dexterous manipulation"
 paperUrl: ""
+citationAuthor: "National and Local Co-Build Humanoid Robotics Innovation Center, Humanoid Robot (Shanghai) Co., Ltd."
+citationYear: "2026"
+primaryClass: "cs.RO"
 description: "EgoLoong combines head-mounted cameras, wrist markers and tactile gloves to capture dexterous human manipulation and replay it on a dual-arm robot."
 ---
 import Result from './components/Result.astro';
@@ -62,3 +65,27 @@ import Result from './components/Result.astro';
   <span lang="en">The robot pulled the box closer and placed all three workpieces inside, with trajectory errors relative to the human demonstration of <strong>5.07–11.93 mm</strong> for the left hand and <strong>6.87–10.76 mm</strong> for the right.</span>
   <span lang="zh-CN">机器人复现了拉盒和三次抓放动作，与真人示范相比，左手轨迹误差为 <strong>5.07–11.93 mm</strong>，右手为 <strong>6.87–10.76 mm</strong>。</span>
 </Result>
+
+<section id="conclusion" aria-labelledby="conclusion-heading">
+  <h2 id="conclusion-heading"><span lang="en">Conclusion</span><span lang="zh-CN">结论</span></h2>
+  <div class="summary" lang="en">
+    <p>EgoLoong provides a complete solution for turning human demonstrations into multimodal training data for dexterous manipulation.</p>
+    <ul>
+      <li><strong>One integrated workflow</strong> connects wearable data capture, 3D hand reconstruction and data processing with simulation and robot replay.</li>
+      <li><strong>Rapid calibration</strong> uses a single sequence of hand movements to align inertial sensors, estimate finger bone lengths and correct tactile pressure offsets.</li>
+      <li><strong>High-precision hand reconstruction</strong> reduced fingertip position RMSE from 47.14 mm with vision and stereo depth alone to <strong>18.13 mm</strong> with multimodal fusion, a <strong>61.55% reduction</strong>.</li>
+      <li><strong>Efficient parallel processing</strong> in EgoLoong Studio cut total processing time by <strong>12.86%–17.62%</strong> across four batch sizes compared with the baseline scheduler on the same hardware.</li>
+    </ul>
+    <p>EgoLoong synchronises first-person video, hand motion and contact pressure so researchers can collect demonstrations for robot learning without a robot on site.</p>
+  </div>
+  <div class="summary" lang="zh-CN">
+    <p>EgoLoong 提供了一套完整的灵巧操作数据采集与处理方案，将真人示范转化为机器人学习所需的多模态训练数据。</p>
+    <ul>
+      <li><strong>一体化流程</strong>贯通可穿戴设备采集、双手三维重建、数据处理、仿真验证与真机回放。</li>
+      <li><strong>一套动作完成三项标定</strong>，快速校正惯性传感器朝向、估计个人指骨长度并补偿触觉压力偏移。</li>
+      <li><strong>高精度手部重建</strong>通过多模态融合，将指尖位置均方根误差（RMSE）从仅使用视觉和双目深度时的 47.14 mm 降至 <strong>18.13 mm</strong>，降幅达 <strong>61.55%</strong>。</li>
+      <li><strong>高效并行处理</strong>依托 EgoLoong Studio 的动态调度，在相同硬件和四种测试批量下，较基线调度算法将总处理时间缩短了 <strong>12.86%–17.62%</strong>。</li>
+    </ul>
+    <p>采集时无需部署机器人，EgoLoong 即可同步记录第一视角画面、双手动作与接触压力，为机器人从真人示范中学习灵巧操作提供数据基础。</p>
+  </div>
+</section>

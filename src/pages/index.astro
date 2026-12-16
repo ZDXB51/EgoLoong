@@ -3,7 +3,17 @@ import { Content, frontmatter as meta } from '../paper.mdx';
 import css from '../styles/global.css?raw';
 import ui from '../ui.js?raw';
 const paperUrl = meta.paperUrl?.trim();
-const items = [['abstract','Abstract','摘要'],['system','System','系统'],['calibration','Calibration','标定'],['reconstruction','Reconstruction','重建'],['processing','Processing','处理'],['replay','Robot replay','回放']];
+const items = [['abstract','Abstract','摘要'],['system','System','系统'],['calibration','Calibration','标定'],['reconstruction','Reconstruction','重建'],['processing','Processing','处理'],['replay','Robot replay','回放'],['conclusion','Conclusion','结论'],['citation','Citation','引用']];
+const arxivId = paperUrl?.match(/^https?:\/\/(?:www\.)?arxiv\.org\/(?:abs|pdf)\/(\d{4}\.\d{4,5}(?:v\d+)?)/)?.[1];
+const citation = [
+  ['author', meta.citationAuthor],
+  ['title', meta.title],
+  ['year', meta.citationYear || (arxivId ? '20' + arxivId.slice(0,2) : '')],
+  ['eprint', arxivId || ''],
+  ['archivePrefix', 'arXiv'],
+  ['primaryClass', meta.primaryClass || ''],
+  ['url', paperUrl || '']
+];
 ---
 <!doctype html>
 <html lang="en">
@@ -47,7 +57,13 @@ const items = [['abstract','Abstract','摘要'],['system','System','系统'],['c
 <nav aria-label="Sections" data-zh="章节导航">
   <div>{items.map(([id,en,zh])=><a href={'#'+id}><span lang="en">{en}</span><span lang="zh-CN">{zh}</span></a>)}</div>
 </nav>
-<main><Content /></main>
+<main>
+  <Content />
+  <section id="citation" aria-labelledby="citation-heading">
+    <h2 id="citation-heading"><span lang="en">Citation</span><span lang="zh-CN">引用</span></h2>
+    <pre tabindex="0" aria-label="BibTeX"><code><span class="entry">@article</span>&#123;<span class="key">egoloong</span>,&#10;{citation.map(([field,value], i) => <Fragment>{'  '}<span class="field">{field}</span> = &#123;{value}&#125;{i === citation.length - 1 ? '\n' : ',\n'}</Fragment>)}&#125;</code></pre>
+  </section>
+</main>
 <footer>
   <a href="#top">EgoLoong ↑</a>
   <p>Adapted from <a href="https://github.com/HuaQianxi/V-Touch">V-Touch</a> and <a href="https://github.com/RomanHauksson/academic-project-astro-template">the academic project page template</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>).</p>
