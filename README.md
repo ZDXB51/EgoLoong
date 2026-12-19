@@ -23,11 +23,3 @@ Furthermore, the data processing platform adopts dependency-aware parallel sched
 | [Pose reconstruction](docs/media/fig-3.png) | On the evaluated sequence, fingertip position RMSE fell from 47.14 mm with vision and stereo depth to 18.13 mm with full fusion. |
 | [Parallel processing](docs/media/fig-4.png) | Dynamic scheduling reduced completion time by 12.86% to 17.62% across the tested batch sizes. |
 | [Robot replay](docs/media/fig-5.png) | The robot pulled the box closer and placed all three workpieces inside, with trajectory errors relative to the human demonstration of 5.07–11.93 mm for the left hand and 6.87–10.76 mm for the right. |
-
-## Project page
-
-Open `docs/index.html` locally with the adjacent `media` directory intact. Use the language button to switch between English and Chinese.
-
-To edit the page, see [the build and publishing guide](PUBLISH.md).
-
-The page adapts [V-Touch](https://github.com/HuaQianxi/V-Touch) and [Roman Hauksson-Neill’s academic project page template](https://github.com/RomanHauksson/academic-project-astro-template). The template is credited under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
