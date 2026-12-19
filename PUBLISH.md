@@ -4,9 +4,9 @@
 
 直接打开 `docs/index.html`。转发离线版时保留整个 `docs` 目录，视频和插图都通过相对路径加载。网页默认英文，右上角可切换中文。首屏静音循环，正文视频点击播放。
 
-## 论文链接
+## 论文与样例链接
 
-在 `src/paper.mdx` 顶部的 `paperUrl: ""` 中填入完整的 arXiv 论文地址，再运行 `npm run build`。地址留空时，Paper 仅占位，Citation 中的链接与论文编号也留空。填写后，Paper 和 Citation 会使用同一地址，引用中的论文编号将从地址提取。机构作者、年份和学科分类分别由 `citationAuthor`、`citationYear` 和 `primaryClass` 指定。
+在 `src/paper.mdx` 顶部修改 `paperUrl` 和 `sampleUrl`，分别设置首屏 Paper 和 Sample 按钮的目标地址。两个按钮均在新标签页打开对应的 GitHub Release。修改后运行 `npm run build`。
 
 ## 更新页面
 

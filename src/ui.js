@@ -26,7 +26,6 @@
     zh=!zh;
     document.documentElement.lang = zh?'zh-CN':'en';
     $('#language').ariaLabel=zh?'Switch to English':'切换至中文';
-    if (!$('#paper').hasAttribute('href')) $('#paper').title=zh?'arXiv 链接待补充':'arXiv link coming soon';
     for (const el of all('[data-zh]')) {
       el.dataset.en ||= el.getAttribute('aria-label');
       el.setAttribute('aria-label',zh?el.dataset.zh:el.dataset.en);

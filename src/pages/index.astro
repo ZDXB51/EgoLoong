@@ -2,18 +2,7 @@
 import { Content, frontmatter as meta } from '../paper.mdx';
 import css from '../styles/global.css?raw';
 import ui from '../ui.js?raw';
-const paperUrl = meta.paperUrl?.trim();
-const items = [['abstract','Abstract','摘要'],['system','System','系统'],['calibration','Calibration','标定'],['reconstruction','Reconstruction','重建'],['processing','Processing','处理'],['replay','Robot replay','回放'],['conclusion','Conclusion','结论'],['citation','Citation','引用']];
-const arxivId = paperUrl?.match(/^https?:\/\/(?:www\.)?arxiv\.org\/(?:abs|pdf)\/(\d{4}\.\d{4,5}(?:v\d+)?)/)?.[1];
-const citation = [
-  ['author', meta.citationAuthor],
-  ['title', meta.title],
-  ['year', meta.citationYear || (arxivId ? '20' + arxivId.slice(0,2) : '')],
-  ['eprint', arxivId || ''],
-  ['archivePrefix', 'arXiv'],
-  ['primaryClass', meta.primaryClass || ''],
-  ['url', paperUrl || '']
-];
+const items = [['abstract','Abstract','摘要'],['system','System','系统'],['calibration','Calibration','标定'],['reconstruction','Reconstruction','重建'],['processing','Processing','处理'],['replay','Robot replay','回放'],['conclusion','Conclusion','结论']];
 ---
 <!doctype html>
 <html lang="en">
@@ -40,12 +29,15 @@ const citation = [
   <div class="intro">
     <h1>EgoLoong</h1>
     <div class="subtitle"><span lang="en">{meta.title.split(': ')[1]}</span><span lang="zh-CN">面向灵巧操作高精度多模态采集的一体化可穿戴系统</span></div>
+    <p class="affiliation">National and Local Co-Build Humanoid Robotics Innovation Center, <span>Humanoid Robot (Shanghai) Co., Ltd.</span></p>
     <div class="actions">
-      <a id="paper" href={paperUrl || undefined} target={paperUrl ? '_blank' : undefined}
-         rel={paperUrl ? 'noopener noreferrer' : undefined} aria-disabled={paperUrl ? undefined : 'true'}
-         title={paperUrl ? 'arXiv' : 'arXiv link coming soon'}>
+      <a id="paper" href={meta.paperUrl} target="_blank" rel="noopener noreferrer">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h6"/></svg>
         Paper
+      </a>
+      <a id="sample" href={meta.sampleUrl} target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+        Sample
       </a>
     </div>
   </div>
@@ -59,14 +51,9 @@ const citation = [
 </nav>
 <main>
   <Content />
-  <section id="citation" aria-labelledby="citation-heading">
-    <h2 id="citation-heading"><span lang="en">Citation</span><span lang="zh-CN">引用</span></h2>
-    <pre tabindex="0" aria-label="BibTeX"><code><span class="entry">@article</span>&#123;<span class="key">egoloong</span>,&#10;{citation.map(([field,value], i) => <Fragment>{'  '}<span class="field">{field}</span> = &#123;{value}&#125;{i === citation.length - 1 ? '\n' : ',\n'}</Fragment>)}&#125;</code></pre>
-  </section>
 </main>
 <footer>
   <a href="#top">EgoLoong ↑</a>
-  <p>Adapted from <a href="https://github.com/HuaQianxi/V-Touch">V-Touch</a> and <a href="https://github.com/RomanHauksson/academic-project-astro-template">the academic project page template</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>).</p>
 </footer>
 <dialog id="viewer" aria-label="Media viewer" data-zh="媒体查看器">
   <button id="close" aria-label="Close" data-zh="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
